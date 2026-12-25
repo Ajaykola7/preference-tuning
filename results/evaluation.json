@@ -1,0 +1,220 @@
+{
+ "Starting model": {
+  "score": 1.6321836709976196,
+  "speech": 0.5740000009536743,
+  "ending": 0.07400000095367432,
+  "variety": 0.9841838479042053,
+  "beats_starting_model": 0.5,
+  "surprise_to_starting_model": 1.6952091455459595,
+  "new_tokens": 94.89399719238281,
+  "drift": 0.0,
+  "learned_reward": -0.41782814264297485,
+  "distinct_pairs": 0.4301795692508002,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a small, ignorant dog named Max. Max was scared and needed help to fix go to the pit. He knew he had to start the pit first.\nTom and Max ran across the pit and unloaded the pit. They worked together and soon the pit was fixed and shiny. Tom was so happy and proud of his new best home. After fixing the pit, the town was filled with joy.\nEveryone clapped and cheered for him. Tom was"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges and castles with their blocks. They had a lot of fun, but they knew that their mom was waiting for them.\nThen something bad happened. Tom and Lily shouted. They had to separate their blocks into small pieces. Tom and Lily were scared. They did not want to lose them. They wanted their blocks back.\n\"Cheese, ice black!\" Lily said.\n\"Are you sure? It's not a normal vegetables!\" Tom"
+   }
+  ]
+ },
+ "dpo-beta0.02": {
+  "score": 1.9470481872558594,
+  "speech": 0.9359999895095825,
+  "ending": 0.012000000104308128,
+  "variety": 0.9990482330322266,
+  "beats_starting_model": 0.7710000276565552,
+  "surprise_to_starting_model": 6.269165992736816,
+  "new_tokens": 95.33799743652344,
+  "drift": 425.217529296875,
+  "learned_reward": 1.505689263343811,
+  "distinct_pairs": 0.8191106634048064,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a dirty baseball. and Ibox can walk.\nTom's I creat seedcks. She helic\u0001ts froz shows and said,.\n buttonts and instinct and turns.....................\"................................."
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges. firewrass one go fall?. welcome, okay..,stic!\".. attach and clumsy... she....!\".............................!\".................................."
+   }
+  ]
+ },
+ "dpo-beta0.1": {
+  "score": 2.1836025714874268,
+  "speech": 0.9980000257492065,
+  "ending": 0.1940000057220459,
+  "variety": 0.9916024208068848,
+  "beats_starting_model": 0.7609999775886536,
+  "surprise_to_starting_model": 2.250979423522949,
+  "new_tokens": 92.97799682617188,
+  "drift": 43.5777473449707,
+  "learned_reward": 2.8661017417907715,
+  "distinct_pairs": 0.5106221307582713,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a dirty baseball bar which he liked very much. One day, he went to go to the pit next to his baseball.\n\" kpack this messy Rex,\" said a girl named Sue. \"That is my baseball. I put it in the lock and you do.\"\nTom and Sue became good friends. They played rail next to each other. Tom said, \"Still the underground snakes,pt them away.\" Sue showed the snake her tears. Tom"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges. Tom helped Lily house up and took their blockboard andff knocked it down.\n\"Hey, myheive brother, mine!\" Tom said, dropping his block.\n\"Tom, watch me, Tom, give me back!\" Lily said.\nBut Tom pulled his losei spear was excited. He tried to get theser troph} ablestairs. blackened, he dropped his sword and his got tear.\n\"Help me, Lily,"
+   }
+  ]
+ },
+ "dpo-beta0.5": {
+  "score": 2.0402345657348633,
+  "speech": 0.9959999918937683,
+  "ending": 0.0560000017285347,
+  "variety": 0.9882346391677856,
+  "beats_starting_model": 0.7120000123977661,
+  "surprise_to_starting_model": 1.8355015516281128,
+  "new_tokens": 95.2300033569336,
+  "drift": 16.896570205688477,
+  "learned_reward": 2.254056692123413,
+  "distinct_pairs": 0.4585915329819888,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a dirty, old bin. Tom thought the bin was boring because it had no go to live alone. He decided to fill his broom and put it in a small box in.\nTom went to his mom and asked, \"Mom, can I help you find a dirty bin?\" His mom looked at the bin and smiled. \"Of course, Tom. You are a great way to see the bin, but first, we must be careful. And we must rem"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges and houses. They had fun together.\n\"Look at my tower!\" Tom said. \"I want my red blocks!\" Lily said, \"No, I want my yellow blocks!\"\nTom's red block was very blue. It was blue and shiny. They could not find any yellow.\nLily saw Tom's blue block and said, \"No, Tom, this black block is mine. I found it first!\"\nTom was busy. He did not let"
+   }
+  ]
+ },
+ "reinforce-penalty0.05": {
+  "score": 2.823093891143799,
+  "speech": 0.9779999852180481,
+  "ending": 0.8600000143051147,
+  "variety": 0.9850939512252808,
+  "beats_starting_model": 0.9279999732971191,
+  "surprise_to_starting_model": 1.4741557836532593,
+  "new_tokens": 70.91600036621094,
+  "drift": 15.496359825134277,
+  "learned_reward": 4.579946517944336,
+  "distinct_pairs": 0.3762707810070566,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a small, ignorant dog named Max. Max said, \"Hi, I am Max.\"\nTom said, \"Hi Max! I am Tom. Do you want to play in the pit?\" Max barked and wagged his tail. Tom and Max played in the pit all day. They had fun.\n<|endoftext|>"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges with the blocks. They were having fun until they were tired of quarreling.\n\"Let's build with the blocks!\" Lily said.\n\"No, I made it too!\" Tom said.\nThey decided to share the blocks and make another tower. They had a lot of fun building new towers with the blocks.\n<|endoftext|>"
+   }
+  ]
+ },
+ "reinforce-penalty0.5": {
+  "score": 2.0979838371276855,
+  "speech": 0.8880000114440918,
+  "ending": 0.2240000069141388,
+  "variety": 0.9859840273857117,
+  "beats_starting_model": 0.7110000252723694,
+  "surprise_to_starting_model": 1.61031174659729,
+  "new_tokens": 91.80400085449219,
+  "drift": 2.5032124519348145,
+  "learned_reward": 2.400569438934326,
+  "distinct_pairs": 0.44366197183098594,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a small, ignorant dog named Max. Max was scared and needed help to hide from the pit. Tom wanted to help Max, so he gave him some food and water.\nTom and Max went to Max's house. The dog looked at the pit and barked. \"Look, Max! I found fish in the pit!\" said Tom. Max was happy to see the fish and was happy too. They both enjoyed the beach together and played in the jungle all day."
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges and monsters. They were having fun.\n\"Look, Lily, I made a builder with my blocks!\" Tom said, pointing to his blanket.\n\"That's great, Tom, I made a sandcastle!\" Lily said, abipeing her tears.\nThey looked outside the bedroom and saw many things on the floor. They saw cars black stripes, toys, and books. They were having fun.\n\"Look, Tom"
+   }
+  ]
+ },
+ "reinforce-penalty0": {
+  "score": 2.8780972957611084,
+  "speech": 0.9959999918937683,
+  "ending": 0.921999990940094,
+  "variety": 0.9600973725318909,
+  "beats_starting_model": 0.9580000042915344,
+  "surprise_to_starting_model": 1.8873547315597534,
+  "new_tokens": 65.14199829101562,
+  "drift": 47.60988235473633,
+  "learned_reward": 5.3129096031188965,
+  "distinct_pairs": 0.2755707352148122,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a small, ignorant dog. Tom said, \"Hi, dog. I like your yard.\"\nSam said, \"Hi, I and I like your dog too. Let's be friends and have fun together.\"\nTom and Sam became friends. They played in the sun and had fun.\n<|endoftext|>"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges. Tom said, \"Hi, I'm Tom, and I like to play with blocks. Can I play with you?\" Lily said, \"Hi, I would meet and play with you too?\"\nTom and Lily became at the playground and played with the blocks. They were very happy. The tree said, \"Hi, Tom and Lily! I was hiding under the black menu. I had fun playing with you, Tom.\" Tom and Lily sat under the"
+   }
+  ]
+ },
+ "sft": {
+  "score": 1.7179499864578247,
+  "speech": 0.6460000276565552,
+  "ending": 0.0860000029206276,
+  "variety": 0.9859500527381897,
+  "beats_starting_model": 0.550000011920929,
+  "surprise_to_starting_model": 1.6731104850769043,
+  "new_tokens": 94.31600189208984,
+  "drift": 6.950360298156738,
+  "learned_reward": 0.24592064321041107,
+  "distinct_pairs": 0.4365079365079365,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found a small, ignorant dog named Tom playing near the tower. Tom liked to watch the dog play with Tom.\nOne sunny day, the dog's owner asked Tom to marry Sam. Tom said, \"Do you want to marry me?\" The dog replied, \"Yes, I would love to marry. What does is your marry?\" Tom thought for a moment and said, \"We will marry when it is cold outside.\"\nWhen Tom and the dog got together, they"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges and monsters. They made a fence, a bridge, a bridge with flowers. They were very strong and important.\nBut something bad happens. A big bad balloon dog was on the wall. The dog jumped on the wall and knocked the window. The windows opened and people flew out. The house was hard and dark. The car was slow and lost black.\nTom and Lily were scared and dropped the balloon. They ran to the house and"
+   }
+  ]
+ },
+ "best-of-4": {
+  "score": 1.9304472208023071,
+  "speech": 0.8040000200271606,
+  "ending": 0.14000000059604645,
+  "variety": 0.986447274684906,
+  "beats_starting_model": 0.6460000276565552,
+  "surprise_to_starting_model": 1.6647392511367798,
+  "new_tokens": 93.96600341796875,
+  "learned_reward": 3.0287973880767822,
+  "distinct_pairs": 0.44306119046295783,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " found the pit. He was very curious and wanted to see what was inside.\nTom tried to open the pit, but it was too heavy. He asked his friend, Sue, to help him open it. Sue tried the best, but she could not open it either. They yelled and called their friend, a big bear named Bob, to help them.\nBob knew what to do. He tried to open the pit, but he couldn't. Tim and Sue worked"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges with the blocks. They could panic when the loud noise outside.\nTom would listen to his mom and disobsh do this. He hugged his mom and said, \"Mom, I need to work with the blocks!\" But when he got to her room, he saw a big box of blocks on the floor. He had an idea.\nHe got to work combing the box and cut his blocks with tape. The blocks were wide and the house was"
+   }
+  ]
+ },
+ "best-of-16": {
+  "score": 2.0380613803863525,
+  "speech": 0.9160000085830688,
+  "ending": 0.13600000739097595,
+  "variety": 0.9860613346099854,
+  "beats_starting_model": 0.6899999976158142,
+  "surprise_to_starting_model": 1.6202747821807861,
+  "new_tokens": 94.60199737548828,
+  "learned_reward": 4.851230144500732,
+  "distinct_pairs": 0.4327954764860019,
+  "samples": [
+   {
+    "opening": "\nOnce upon a time, in a warm and sunny place, there was a big pit. A little boy named Tom",
+    "continuation": " liked to play near the pit. Every day, Tom would jump and splash in the pit.\nOne day, Tom met a dog named Max. Max had rough barks a lot. Tom said, \"Hi, Max! Do you like helping me?\" Max smiled and said, \"I don't mind, I like to play here too.\"\nTom and Max played near the pit all day. They splashed and had lots of fun. But then, something disturbed the"
+   },
+   {
+    "opening": "\n\n\nTom and Lily were playing with their toys in the living room. They liked to build towers and brid",
+    "continuation": "ges and castles. They had a lot of fun.\nThen Tom found a big ashtray in the bedroom book. It was sharp and sharp. He put it in the air or a flashlight. He tried to knock it down with his rubber.\n\"Look, Lily, I have a teddy bear!\" he said, showing her his toy car.\n\"Wow, a teddy bear is great! Can I hold it?\" Lily asked.\nTom gave"
+   }
+  ]
+ }
+}

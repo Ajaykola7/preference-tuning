@@ -1,0 +1,13 @@
+{
+ "pairs": 6500,
+ "noise": 0.5,
+ "reader_picked_the_better_one": 0.7147523164749146,
+ "pairs_with_a_better_one": 0.8478461503982544,
+ "base": {
+  "speech": 0.5529230833053589,
+  "ending": 0.06830769032239914,
+  "variety": 0.9857508540153503
+ },
+ "base_score": 1.606981635093689,
+ "mean_new_tokens": 94.79830932617188
+}
