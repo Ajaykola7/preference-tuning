@@ -94,7 +94,7 @@ place, there was a big pit. A little boy named Tom":
   > found a dirty baseball. and Ibox can walk. Tom's I creat seedcks. [...] buttonts and instinct and
   > turns....................."......
 
-On the laptop's GPU (Apple M3 Pro), the starting model took 37 minutes, each policy-gradient run about 35, each DPO run
+On the laptop's GPU, the starting model took 37 minutes, each policy-gradient run about 35, each DPO run
 about 6, the reward model 4 and fine-tuning 1. All the scoring in `evaluate.py` took 23 minutes.
 
 ## How it works
