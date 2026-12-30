@@ -106,7 +106,7 @@ def main():
                   loc="upper center", ncol=len(keys), frameon=False, fontsize=9.5)
     figure.tight_layout(rect=(0, 0, 1, 0.93))
     arguments.out.parent.mkdir(exist_ok=True)
-    figure.savefig(arguments.out, dpi=125)
+    figure.savefig(arguments.out, dpi=125, metadata={"Software": None})
 
 
 if __name__ == "__main__":
